@@ -1,0 +1,9 @@
+{
+  "name": "estooldos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Acompanhamento pessoal de estudos com armazenamento local.",
+  "scripts": {
+    "test": "node tests/test.cjs"
+  }
+}
